@@ -4,6 +4,7 @@ A Python-based Google Calendar Personal Assistant that uses voice commands from 
 
 ---
 
+
 ## ✨ Features  
 This assistant can:  
 - 📅 **Schedule events** in your Google Calendar.  
@@ -13,7 +14,9 @@ This assistant can:
 
 ---
 
+
 ## ⚙️ Setup Instructions  
+
 
 ### 1. Clone the Repository  
 
@@ -56,18 +59,19 @@ Personal_Assistant/
 │── requirements.txt
 ```
 
+
 ## 🎤 Preparing the Audio File
 
 - Place your audio.wav file inside the Data/ folder.
 - The file should contain clear voice commands in English.
 
 Examples of supported commands:
-
 | Example Voice Command                                                   | Action Performed                                                                             |
 | ----------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
 | “Schedule event with Tom at 1 Sep 2025 time 10am to 12am about project” | Creates a calendar event for Tom on 1st Sep 2025 from 10 AM to 12 AM with subject *project*. |
 | “Delete meeting with Tom event”                                         | Cancels the event with Tom.                                                                  |
 | “List incoming events”                                                  | Shows your upcoming scheduled events.                                                        |
+
 
 
 ## 🚀 Usage
@@ -84,11 +88,13 @@ The assistant will:
 4) Perform the corresponding Google Calendar operation.
 
 
+
 ## 📌 Notes
 
 - On the first run, a browser will open asking you to log in with your Google account and grant Calendar access.
 - This will create a token.json file automatically for future use.
 - Ensure your audio.wav contains clear instructions similar to the examples above.
+
 
 
 ## 🛠️ Tech Stack
