@@ -1,4 +1,4 @@
-# Personal Assistant 🎙️📅
+# Personal Assistant 🎙️
 
 A Python-based Google Calendar Personal Assistant that uses voice commands from an audio file to schedule, cancel, and list events.
 
